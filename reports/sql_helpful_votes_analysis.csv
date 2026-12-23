@@ -1,0 +1,4 @@
+sentiment,reviews_with_vote_data,average_helpful_votes,maximum_helpful_votes
+Negative,763,4.98,422
+Neutral,1475,1.17,730
+Positive,31892,0.5,814

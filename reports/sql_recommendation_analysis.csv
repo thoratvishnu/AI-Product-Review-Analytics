@@ -1,0 +1,4 @@
+sentiment,total_reviews,recommended_reviews,recommendation_percentage
+Positive,32314,31660.0,97.98
+Neutral,1499,938.0,62.58
+Negative,812,83.0,10.22
